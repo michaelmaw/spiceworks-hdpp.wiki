@@ -1,7 +1,7 @@
 ## Version History
 
 ### v3.5 (TBD)
-- Fixed: "Ticket Rows" feature does not properly convert string values to integers, creating in unexpected results (such as only showing 1 row if "18" rows is selected)
+- Fixed: "Ticket List Height" option does not properly convert string values to integers, creating unexpected results (such as only showing 1 ticket row if "18 Tickets" is selected)
 
 ### v3.4 (Apr 5, 2016)
 - Added: Help Desk "Leaderboard" displaying the top-ten most productive help desk techs at the top-left of the ticket list
