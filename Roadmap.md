@@ -1,0 +1,7 @@
+- (TO DO) Fix: Highlight required fields in red if they do not pass validation
+- (TO DO) Add: Ticket list row coloring based on priorities, etc.
+- (TO DO) Add: Show tickets counts for all other groupings
+- (MAYBE) Add: Look into grouping all attachments into their own section (out of the comment feed)
+- (MAYBE) Add: A feature to easily CC Supervisors on a ticket, based on contact info for the ticket submitter
+- (MAYBE) Fix: “Related Items” field cannot be added to the Quick Entry toolbar
+- (INVESTIGATE) Fix: Adding a CC'd user as the Assignee removes them from the CC list, and then if you change Assignee it doesn't add them back to CC
