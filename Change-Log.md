@@ -1,5 +1,3 @@
-# Help Desk PowerPack - Change Log
-
 ## Version History
 
 ### v3.5 (TBD)
