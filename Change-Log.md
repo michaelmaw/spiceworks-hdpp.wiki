@@ -1,6 +1,6 @@
 # Help Desk PowerPack - Change Log
 
-## Releases
+## Version History
 
 ### v3.5 (TBD)
 - Fixed: "Ticket Rows" feature does not properly convert string values to integers, creating in unexpected results (such as only showing 1 row if "18" rows is selected)
